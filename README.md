@@ -1,93 +1,155 @@
 # ERIS
 
+**Embedded Runtime Installation Software**
 
+*Uninvited. Still here.*
 
-## Getting started
+[Wiki](https://gitlab.com/lu.cy/eris/-/wikis/home)
+ | [Contributing](CONTRIBUTING.md)
+ | [License](LICENSE)
+ | [Ko-fi](https://ko-fi.com/gooseythelucy)
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+ERIS is a software jailbreak installer for Hyundai Motor Group's Linux-based Standard-class Gen5W (`S5W_L`) in-car infotainment systems using the legacy update path.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+> [!warning] Use ERIS at your own risk
+> Modifying your vehicle's software can be incredibly risky.
+> By using ERIS, its affiliated projects, or software installed through it, you accept full responsibility for any detrimental effects arising from its use, including, but not limited to:
+> - loss of warranty coverage
+> - a bricked head unit
+> - thermonuclear war
+> - dead USB flash drives; or
+> - getting fired after your in-vehicle infotainment system guides you into a pond.
+>
+> Modifying your vehicle in this way may be illegal in your jurisdiction.
+> It is your responsibility to ensure you comply with all applicable laws and regulations.
+>
+> While great care is taken to reduce the risk of Bad Things happening, ERIS is provided as-is and without warranty.
 
-## Add your files
+> [!important] ERIS is free software
+> If you paid for ERIS, or paid someone to install it for you, you were scammed. Ask for your money back.
+>
+> ERIS has no paid edition, activation fee, authorised reseller, or approved installation service. Installation is intentionally simple and fully documented in the [ERIS Wiki](https://gitlab.com/lu.cy/eris/-/wikis/home).
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+> [!tip] Exploit Credit
+> Huge thank you to Hurtigfyr/CloudPapi for finding and releasing [usb2root](https://github.com/CloudPapi/gen5w-s5w_l-usb2root), the exploit ERIS is built on.
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/lu.cy/eris.git
-git branch -M main
-git push -uf origin main
-```
+[[_TOC_]]
 
-## Integrate with your tools
+## Support ERIS
 
-* [Set up project integrations](https://gitlab.com/lu.cy/eris/-/settings/integrations)
+ERIS is developed independently and made available free of charge. Researching the platform, writing and reviewing code, maintaining documentation, preparing release packages, and testing changes on real hardware all take considerable time, effort, storage space, and the costs associated with that.
 
-## Collaborate with your team
+Donations help me continue this work across ERIS and related Gen5W projects, including further compatibility testing and documentation, and help cover the costs of storage, USB media, test equipment, vehicle access, and the time spent developing ERIS and my related Gen5W projects.
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/gooseythelucy)
 
-## Test and Deploy
+Donations are entirely optional and do not purchase support, development priority, features, or any guarantee of compatibility.
 
-Use the built-in continuous integration in GitLab.
+## Compatibility
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+ERIS is designed to be compatible with Standard-class Gen5W (`S5W_L`) vehicles using the legacy updater path. You can check which updater path your vehicle uses at [Gen5W Quick Check](https://gen5w-check.jailbreak.guide/).
 
-***
+### Compatibility status
 
-# Editing this README
+| Vehicle | Market | Installed software | Result |
+|---|---|---|---|---|
+| All models | Any | `260820` | Testing |
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+The [Compatibility wiki page](https://gitlab.com/lu.cy/eris/-/wikis/compatibility) is the maintained compatibility list and may contain newer reports than this README.
 
-## Suggestions for a good README
+If your vehicle uses a different software platform or updater path:
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+- For a UNECE `S5W_L` system, use [SINON](https://gitlab.com/lu.cy/eris), the ERIS' sister project for UNECE cars.
+- For an `S5W_M` system, see [NEMESIS](https://github.com/xwtk/hmg_nemesis) or [HMG-API](https://github.com/Open-HMG/HMG-API). These are independent projects: ERIS is not affiliated with and does not endorse them. These links are provided only to direct owners of incompatible vehicles towards potentially relevant alternatives.
 
-## Name
-Choose a self-explaining name for your project.
+## Philosophy
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+ERIS is intended to be a foundation for Linux-based jailbreaks, not a collection of vehicle modifications. It aims to touch as few files and make as few changes to the root file system as possible.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+ERIS' features include:
+- placing SMACK into permissive mode so that its access-control policy does not prevent payloads from working (note this isn't strictly needed on legacy cars)
+- providing a small USB payload runner for executing user-supplied code as root
+- adding a visible entry to the Settings application confirming that ERIS is installed
+- providing a boot-time recovery path for emergency recovery
+- supporting clean uninstallation
+- providing an entry point for installing separate modification packages.
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+ERIS deliberately does not provide vehicle features such as:
+- wireless CarPlay or Android Auto
+- phone-projection turn-by-turn directions in the instrument cluster or head-up display
+- automatic changes to, or disabling of, vehicle settings
+- manual battery preconditioning controls; or
+- CarPlay Ultra.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+Some of these features may be technically possible on the platform, but they are intentionally outside ERIS's scope, and may eventually be provided by separate projects.
+
+Keeping ERIS small makes it easier to understand, maintain, recover, and remove. Installing ERIS should not silently turn the head unit into something else; it should give its owner a reliable way to decide what runs on it, no matter what that software may be.
+
+## Responsible use
+
+ERIS is intended for lawful use on systems you own or have permission to modify. It does not grant permission to violate applicable laws, interfere with vehicle safety systems, or infringe the rights of others.
+
+The creators of ERIS do not support using ERIS to:
+- defeat driver-distraction safeguards for use while a vehicle is in motion
+- track, monitor, or collect information about individuals without their express consent and knowledge
+- access or modify vehicles, systems, or property without the owner's express consent and knowledge
+- deliberately damage property; or
+- knowingly endanger vehicle occupants or other road users.
+
+No assistance will be provided for these or similarly unethical use cases. Contributions designed to enable them will be rejected, and people seeking such assistance may be restricted from contributing or otherwise participating in the project.
+
+This responsible-use statement is a project policy. It does not add restrictions to the rights granted under this project's license.
 
 ## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+ERIS' builder encrypts the installer into a `VarUpgrade` file using a Hyundai TE2 xcryption key that you supply at build time.
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+The key is not included in ERIS. You either pass it with `-k`/`--key`, or set the `ERIS_KEY` environment variable:
+
+```sh
+eris-builder --key <TE2-xcryption-key>
+# or
+ERIS_KEY=<TE2-xcryption-key> eris-builder
+```
+
+Copy the resulting `VarUpgrade` to the root of a FAT32 or exFAT USB stick, then blug the stick into the head unit. Confirm the `Install ERIS?` popup to install ERIS, the head unit will reboot when installation completes.
+
+The ERIS wiki also explains how to:
+
+- [check compatibility](https://gitlab.com/lu.cy/eris/-/wikis/compatibility)
+- [run payloads and use ERIS](https://gitlab.com/lu.cy/eris/-/wikis/using-eris)
+- [troubleshoot problems](https://gitlab.com/lu.cy/eris/-/wikis/troubleshooting)
+- [uninstall ERIS](https://gitlab.com/lu.cy/eris/-/wikis/uninstallation)
+- [report an issue](https://gitlab.com/lu.cy/eris/-/wikis/reporting-issues)
+
+Instructions for building ERIS itself are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## AI usage and contribution rules
+
+ERIS is human-led. Its code is reviewed by humans, and the codebase is understood in its entirety. AI-assisted tools have been primarily used for testing and code quality review within ERIS, as a last-resort check to prevent human errors from slipping through (although Rust already helps here).
+
+`AGENTS.md` was drafted with AI assistance and reviewed by a human. I do not know how agent instruction files are supposed to work and have no real interest in learning, but people *will* try to vibe code nonsense for this project. Giving their agents some rules to follow is probably better than leaving them entirely unsupervised.
+
+ERIS is designed to be human-first, readable, and easily understood. The unfortunate reality of the world in `[CURRENT_YEAR]` is that vibe coded slop is inescapable. Therefore, it's not possible nor reasonable to prohibit the use of AI tools in contributions to ERIS.
+
+Instead, any AI use must be disclosed in merge requests, issues, and other submitted contributions. Contributors must understand the code they submit in its entirety.
+
+Every merge request will be reviewed by a human. Reviewers may also use AI-assisted tools as part of that review. Contributions will only be accepted when the code meets the project's quality standards and the contributor demonstrates an understanding of the submitted work.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md) for more information.
 
 ## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or merge request.
 
 ## License
-For open source projects, say how it is licensed.
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+ERIS is free and open-source software licensed under the [GNU General Public License version 3 only](LICENSE).
+
+Copyright © 2026 ERIS contributors.
+
+## Disclaimer
+
+ERIS is an independent project and is not affiliated with, authorised by, or endorsed by Hyundai Motor Group, its brands, subsidiaries, suppliers, or affiliates.
+
+All product names and trademarks belong to their respective owners.
