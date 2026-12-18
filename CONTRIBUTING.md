@@ -40,7 +40,7 @@ Build all release artifacts from the repository root:
 ./build.sh
 ```
 
-The build script compiles the runtime, and uninstaller for the head unit before compiling installer, then finally compiling the native builder.
+The build script compiles the runtime, and uninstaller for the head unit, then the installer, and finally the native builder.
 
 ## Engineering standards
 

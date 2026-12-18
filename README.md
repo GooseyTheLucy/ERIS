@@ -59,7 +59,7 @@ The [Compatibility wiki page](https://gitlab.com/lu.cy/eris/-/wikis/compatibilit
 
 If your vehicle uses a different software platform or updater path:
 
-- For a UNECE `S5W_L` system, use [SINON](https://gitlab.com/lu.cy/eris), the ERIS' sister project for UNECE cars.
+- For a UNECE `S5W_L` system, use [SINON](https://gitlab.com/lu.cy/sinon), the ERIS' sister project for UNECE cars.
 - For an `S5W_M` system, see [NEMESIS](https://github.com/xwtk/hmg_nemesis) or [HMG-API](https://github.com/Open-HMG/HMG-API). These are independent projects: ERIS is not affiliated with and does not endorse them. These links are provided only to direct owners of incompatible vehicles towards potentially relevant alternatives.
 
 ## Philosophy
@@ -112,7 +112,7 @@ eris-builder --key <TE2-xcryption-key>
 ERIS_KEY=<TE2-xcryption-key> eris-builder
 ```
 
-Copy the resulting `VarUpgrade` to the root of a FAT32 or exFAT USB stick, then blug the stick into the head unit. Confirm the `Install ERIS?` popup to install ERIS, the head unit will reboot when installation completes.
+Copy the resulting `VarUpgrade` to the root of a FAT32 or exFAT USB stick, then plug the stick into the head unit. Confirm the `Install ERIS?` popup to install ERIS, the head unit will reboot when installation completes.
 
 The ERIS wiki also explains how to:
 

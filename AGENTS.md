@@ -8,7 +8,7 @@ ERIS is a small, reversible jailbreak foundation for supported Hyundai Motor Gro
 - `builder`: creates an encrypted VarUpgrade file on the host containing the ERIS installer, using a user-supplied key.
 - `installer`: modifies the live root filesystem.
 - `runtime`: provides the persistent USB payload runner.
-- `uninstaller`: removes ERIS and restores affected system state. -->
+- `uninstaller`: removes ERIS and restores affected system state.
 
 Consult `README.md` when work affects project scope, compatibility, or responsible use. Consult `CONTRIBUTING.md` when preparing a contribution or merge request.
 
