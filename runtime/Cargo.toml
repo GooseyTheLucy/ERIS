@@ -1,0 +1,13 @@
+[package]
+name = "eris-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "eris"
+path = "src/main.rs"
+
+[dependencies]
+nix = { version = "0.31", default-features = false, features = ["process", "signal"] }
