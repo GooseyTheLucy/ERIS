@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright © 2026 ERIS contributors
+
+[Unit]
+Description=ERIS runtime
+Wants=smack-setup.service
+After=smack-setup.service
+
+[Service]
+ExecStart=/app/share/eris/eris
+Restart=on-failure
+RestartSec=1
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=multi-user.target
