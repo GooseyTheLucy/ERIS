@@ -52,8 +52,9 @@ ERIS is designed to be compatible with Standard-class Gen5W (`S5W_L`) vehicles u
 ### Compatibility status
 
 | Vehicle | Market | Installed software | Result |
-|---|---|---|---|---|
-| All models | Any | `260820` | Testing |
+|---|---|---|---|
+| 2024 Hyundai IONIQ 5 | Europe | `260128` | Confirmed |
+| Most legacy updater cars | Australia | `260820` | Confirmed in VM |
 
 The [Compatibility wiki page](https://gitlab.com/lu.cy/eris/-/wikis/compatibility) is the maintained compatibility list and may contain newer reports than this README.
 
