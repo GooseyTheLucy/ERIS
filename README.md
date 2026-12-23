@@ -61,6 +61,7 @@ ERIS is designed to be compatible with Standard-class Gen5W (`S5W_L`) vehicles u
 | 2022 - 2023 Kia EV6 (including GT) | Europe | `260820` | Confirmed |
 | 2023 Kia Niro | Europe | `260128` | Confirmed |
 | 2021 Kia Sportage | Europe | `260820` | Confirmed |
+| 2023 Kia EV6 | Australia | `251204` | Confirmed |
 | 2023 Kia EV6 | Australia | `260820` | Confirmed |
 | All legacy updater cars | All regions | `260820` | Confirmed in VM |
 
