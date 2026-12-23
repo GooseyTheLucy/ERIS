@@ -15,7 +15,6 @@ use std::process::{self, Command};
 
 const ROOT: &str = "/";
 const USB_MEDIA_ROOT: &str = "/media/usb";
-const SYSTEMCTL: &str = "/bin/systemctl";
 const SYNC: &str = "/bin/sync";
 
 type Result<T> = std::result::Result<T, Box<dyn Error + Send + Sync>>;
@@ -112,14 +111,15 @@ fn sync_filesystem() -> io::Result<()> {
     }
 }
 
-fn reboot() -> io::Result<()> {
-    let status = Command::new(SYSTEMCTL).arg("reboot").status()?;
+fn reboot() -> Result<()> {
+    zbus::block_on(async {
+        let connection = zbus::Connection::system().await?;
+        let proxy = zbus::Proxy::new(&connection, "com.lge.car.micom", "/Ihu", "com.lge.car.micom.ihu").await?;
 
-    if status.success() {
-        Ok(())
-    } else {
-        Err(io::Error::other(format!(
-            "systemctl exited with {status} while rebooting"
-        )))
-    }
+        let payload = vec![0_u8, 0_u8];
+
+        proxy.call_method("SetHWPeripheralReset", &(payload)).await?;
+    
+    Ok(())
+    })
 }
