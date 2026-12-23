@@ -53,13 +53,15 @@ ERIS is designed to be compatible with Standard-class Gen5W (`S5W_L`) vehicles u
 
 | Vehicle | Market | Installed software | Result |
 |---|---|---|---|
-| 2024 Hyundai IONIQ 5 | Europe | `260128` | Confirmed |
+| 2022 - 2024 Hyundai IONIQ 5 | Europe | `260128` | Confirmed |
+| 2020 Hyundai i30 N | Europe | `260820` | Confirmed |
 | 2020 Kia NIRO EV | Europe | `260128` | Confirmed |
 | 2021 Kia Ceed | Europe | `260820` | Confirmed |
 | 2022 - 2023 Kia EV6 | Europe | `260128` | Confirmed |
 | 2022 - 2023 Kia EV6 (including GT) | Europe | `260820` | Confirmed |
 | 2023 Kia Niro | Europe | `260128` | Confirmed |
 | 2021 Kia Sportage | Europe | `260820` | Confirmed |
+| 2023 Kia EV6 | Australia | `260820` | Confirmed |
 | All legacy updater cars | All regions | `260820` | Confirmed in VM |
 
 The [Compatibility wiki page](https://gitlab.com/lu.cy/eris/-/wikis/compatibility) is the maintained compatibility list and may contain newer reports than this README.
