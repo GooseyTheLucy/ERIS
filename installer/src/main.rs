@@ -35,7 +35,7 @@ fn run() -> Result<()> {
         return Ok(());
     }
 
-    system_popup::show_progress()?;
+    let _progress_connection = system_popup::show_progress()?;
     report("installation-confirmed");
 
     let root = Path::new(ROOT);
