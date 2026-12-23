@@ -22,7 +22,7 @@ fn main() -> Result<()> {
         return Ok(());
     }
 
-    system_popup::show_progress()?;
+    let _progress_connection = system_popup::show_progress()?;
     uninstall()?;
     reboot()
 }
