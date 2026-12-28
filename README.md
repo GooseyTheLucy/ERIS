@@ -9,7 +9,9 @@
  | [License](LICENSE)
  | [Ko-fi](https://ko-fi.com/gooseythelucy)
 
-ERIS is a software jailbreak installer for Hyundai Motor Group's Linux-based Standard-class Gen5W (`S5W_L`) in-car infotainment systems using the legacy update path.
+ERIS is a jailbreak for Hyundai Motor Group’s Linux Gen5W Standard-class infotainment systems (`S5W_L`) with the original (legacy) updater. It works on cars such as the [Hyundai IONIQ 5](https://gen5w-check.jailbreak.guide/ioniq5) and [Kia EV6](https://gen5w-check.jailbreak.guide/ev6) in European, Australian, and other `S5W_L` markets.
+
+[Check your vehicle and region in Gen5W Quick Check](https://gen5w-check.jailbreak.guide/).
 
 > [!warning] Use ERIS at your own risk
 > Modifying your vehicle's software can be incredibly risky.
@@ -47,7 +49,7 @@ Donations are entirely optional and do not purchase support, development priorit
 
 ## Compatibility
 
-ERIS is designed to be compatible with Standard-class Gen5W (`S5W_L`) vehicles using the legacy updater path. You can check which updater path your vehicle uses at [Gen5W Quick Check](https://gen5w-check.jailbreak.guide/).
+ERIS is compatible with Standard-class Gen5W (`S5W_L`) vehicles using the legacy updater path, such as the Hyundai IONIQ 5, Kia EV6, and more. You can check which updater path your vehicle uses with [Gen5W Quick Check](https://gen5w-check.jailbreak.guide/).
 
 ### ERIS compatibility quick reference
 
@@ -69,7 +71,13 @@ ERIS is designed to be compatible with Standard-class Gen5W (`S5W_L`) vehicles u
 | 2022 Kia Sorento | Europe | `260820` | Confirmed |
 | All legacy updater cars | All regions | `260820` | Confirmed in VM |
 
-The [Compatibility wiki page](https://gitlab.com/lu.cy/eris/-/wikis/compatibility) is the maintained compatibility list and may contain newer reports than this README.
+The [Compatibility wiki page](https://gitlab.com/lu.cy/eris/-/wikis/compatibility) is the full maintained compatibility list and may contain more info than this README.
+
+ERIS currently supports the latest Gen5W software, being version `260820`.
+
+### Is ERIS right for my IONIQ 5 or EV6?
+
+ERIS works on the Hyundai IONIQ 5 and the Kia EV6 in `S5W_L` regions such as Europe and Australia. Select your vehicle and region in [Gen5W Quick Check](https://gen5w-check.jailbreak.guide/) to determine which jailbreak to use.
 
 If your vehicle uses a different software platform or updater path:
 
@@ -116,7 +124,9 @@ This responsible-use statement is a project policy. It does not add restrictions
 
 ## Usage
 
-ERIS' builder encrypts the installer into a `VarUpgrade` file using a Hyundai TE2 xcryption key that you supply at build time.
+A pre-built `VarUpgrade` is available from the [latest ERIS release](https://gitlab.com/lu.cy/eris/-/releases/permalink/latest#release). Download it and follow the [ERIS installation guide](https://gitlab.com/lu.cy/eris/-/wikis/installation). You do not need a key when using the pre-built file.
+
+If you wish to build your own installer, the ERIS builder encrypts the installer into a `VarUpgrade` file using a Hyundai TE2 xcryption key that you supply at build time.
 
 The key is not included in ERIS. You either pass it with `-k`/`--key`, or set the `ERIS_KEY` environment variable:
 
