@@ -49,20 +49,24 @@ Donations are entirely optional and do not purchase support, development priorit
 
 ERIS is designed to be compatible with Standard-class Gen5W (`S5W_L`) vehicles using the legacy updater path. You can check which updater path your vehicle uses at [Gen5W Quick Check](https://gen5w-check.jailbreak.guide/).
 
-### Compatibility status
+### ERIS compatibility quick reference
 
 | Vehicle | Market | Installed software | Result |
 |---|---|---|---|
 | 2022 - 2024 Hyundai IONIQ 5 | Europe | `260128` | Confirmed |
 | 2020 Hyundai i30 N | Europe | `260820` | Confirmed |
-| 2020 Kia NIRO EV | Europe | `260128` | Confirmed |
+| 2022 Hyundai i30 Sedan N | Australia | `260820` | Confirmed |
+| 2019 - 2023 Hyundai Kona Electric | Europe | `260820` | Confirmed |
+| 2023 Hyundai Tucson HEV | Europe | `260820` | Confirmed |
+| 2020 Kia Niro EV | Europe | `260128` | Confirmed |
 | 2021 Kia Ceed | Europe | `260820` | Confirmed |
 | 2022 - 2023 Kia EV6 | Europe | `260128` | Confirmed |
-| 2022 - 2023 Kia EV6 (including GT) | Europe | `260820` | Confirmed |
+| 2022 - 2024 Kia EV6 (including GT) | Europe | `260820` | Confirmed |
 | 2023 Kia Niro | Europe | `260128` | Confirmed |
 | 2021 Kia Sportage | Europe | `260820` | Confirmed |
 | 2023 Kia EV6 | Australia | `251204` | Confirmed |
 | 2023 Kia EV6 | Australia | `260820` | Confirmed |
+| 2022 Kia Sorento | Europe | `260820` | Confirmed |
 | All legacy updater cars | All regions | `260820` | Confirmed in VM |
 
 The [Compatibility wiki page](https://gitlab.com/lu.cy/eris/-/wikis/compatibility) is the maintained compatibility list and may contain newer reports than this README.
